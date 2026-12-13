@@ -1,0 +1,6 @@
+{
+  "name": "JSAtlas — fastthermodynamics",
+  "description": "Thư viện tính toán thuần và dựng hình SceneIR cho Nhiệt học, Nhiệt động lực học và Chất khí (fastthermodynamics) kèm ứng dụng kiểm soát & chạy thử API JSAtlas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
